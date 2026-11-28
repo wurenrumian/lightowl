@@ -1,0 +1,42 @@
+{
+  "manifestVersion": 2,
+  "id": "night-owl-custom",
+  "publisher": "wurenrumian",
+  "name": "Night Owl (Custom) for Orca",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Sarah Drasner's Night Owl, tuned for late-night coding, and its Light Owl daytime companion.",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/night-owl-theme",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "night-owl",
+        "title": "Night Owl (Custom)",
+        "path": "themes/night-owl.json"
+      },
+      {
+        "id": "night-owl-light",
+        "title": "Night Owl Light (Custom)",
+        "path": "themes/night-owl-light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "night-owl",
+        "title": "Night Owl (Custom)",
+        "path": "terminal/night-owl.json"
+      },
+      {
+        "id": "night-owl-light",
+        "title": "Night Owl Light (Custom)",
+        "path": "terminal/night-owl-light.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
+
