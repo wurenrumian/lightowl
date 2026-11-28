@@ -39,22 +39,26 @@
 `%APPDATA%\orca\plugins\stablyai.orca-night-owl-theme\<hash>` 复制而来。
 上游：https://github.com/stablyai/orca-plugins/tree/main/plugins/night-owl-theme
 
-已作为本地插件安装到 Orca：
+它在本机是一个独立 git 仓库，并已作为 Orca 项目注册：
 
 | 项 | 值 |
 | --- | --- |
-| plugin key | `wurenrumian.night-owl-custom` |
-| 主题名 | Night Owl (Custom)、Night Owl Light (Custom) |
-| 来源 | local-path `D:\Project\orca-theme` |
+| 项目路径 | `D:\Project\orca-theme` |
+| Orca repo id | `3de605ca-aa97-4bf0-ae96-b5802cd9a6e7` |
+| kind | git（`main` 分支，已含首个提交） |
+| 状态 | 只是项目，**没有**作为插件安装，Orca 当前主题仍是官方 Night Owl |
 
-原始 id `orca-night-owl-theme` 是官方保留名，装不了，所以改成 `night-owl-custom`。
+副本里的 manifest 已按自己的命名改过（`publisher: wurenrumian`、`id: night-owl-custom`，
+主题标题带 `(Custom)`），因为 `orca-night-owl-theme` 是官方保留 id，直接装会被拒。
 
-改完自检并应用到 Orca：
+想把改动装回 Orca 时：
 
 ```powershell
 orca plugin validate D:\Project\orca-theme
 orca plugin check D:\Project\orca-theme
-orca plugin update wurenrumian.night-owl-custom   # 把改动推回 Orca
+orca plugin install D:\Project\orca-theme
+orca plugin update wurenrumian.night-owl-custom   # 之后每次改完再推
 ```
 
-然后在 Settings → Appearance 里把主题指到 `plugin:wurenrumian.night-owl-custom/night-owl-light`（或深色的 `/night-owl`），终端同理。
+装好后到 Settings → Appearance 把主题指到 `plugin:wurenrumian.night-owl-custom/night-owl-light`
+（深色是 `/night-owl`），终端同理；不想要了 `orca plugin uninstall wurenrumian.night-owl-custom`。
