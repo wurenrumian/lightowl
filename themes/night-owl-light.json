@@ -13,13 +13,14 @@
     "--input": "#d9d9d9",
     "--sidebar": "#f0f0f0",
     "--sidebar-border": "#f0f0f0",
-    "--foreground": "#403f53",
-    "--primary-foreground": "#2b2b2b",
-    "--muted-foreground": "#403f53",
-    "--accent-foreground": "#403f53",
+    "--foreground": "#1d1e29",
+    "--primary-foreground": "#101218",
+    "--muted-foreground": "#5f5e6d",
+    "--accent-foreground": "#1d1e29",
     "--ring": "#93a1a1",
-    "--sidebar-foreground": "#403f53",
-    "--sidebar-primary-foreground": "#2b2b2b"
+    "--sidebar-foreground": "#292a38",
+    "--worktree-sidebar-foreground": "#000000",
+    "--sidebar-primary-foreground": "#14151d"
   },
   "tokenColors": [
     {

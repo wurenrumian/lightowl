@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "light",
   "terminal": {
-    "foreground": "#403f53",
+    "foreground": "#262733",
     "background": "#f6f6f6",
     "cursor": "#90a7b2",
     "selectionBackground": "#e0e0e0",

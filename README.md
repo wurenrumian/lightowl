@@ -1,9 +1,12 @@
-# Night Owl for Orca
+# Light Owl for Orca
 
-- Night Owl (dark)
-- Night Owl Light (light)
+A light-only Orca theme based on Sarah Drasner's Night Owl Light, with darker interface text and a clearer settings sidebar.
 
-Choose a theme under Settings → Appearance; its terminal colors are offered alongside it.
+- Install from Settings → Plugins by searching for **Light Owl**.
+- Choose **Light Owl** under Settings → Appearance; matching terminal colors are offered alongside it.
+- Manual install: `orca plugin install wurenrumian/lightowl`
+
+Repository: https://github.com/wurenrumian/lightowl
 
 ## Attribution
 
